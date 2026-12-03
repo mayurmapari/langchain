@@ -1,0 +1,261 @@
+[
+  {
+    "question": "What are Cognizant Foundation's six core values?",
+    "expected_answer": "Transparency, Passion, Empowerment, Collaboration, Impact Focus, and Integrity.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "Who is covered by Cognizant Foundation's Code of Ethics, and which activities does it cover?",
+    "expected_answer": "It applies to CF employees, core committee members, Cognizant volunteers, vendors, NGO partners (collectively called Associates), and CF Directors. It covers CF-related activities over which CF has operational control.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "How must CF Directors and Associates report suspected violations of the Code, company policies, or law?",
+    "expected_answer": "They must report suspected violations to the CEO or the CF Board of Directors. CF expects individuals to feel comfortable asking questions or reporting concerns without fear of retaliation, and good-faith reporters must not face retaliation.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What labour practices does Cognizant Foundation prohibit?",
+    "expected_answer": "CF does not use child labour or forced labour, does not condone human trafficking, and will not work with third parties that engage in these practices. Associates are entitled to fair wages and hours consistent with local laws and a workplace free from discrimination.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What should CF Associates do if they identify a potential health or safety issue or witness workplace violence?",
+    "expected_answer": "They should promptly report potential health and safety issues to their reporting manager. Violence, threats, intimidation, bullying, abuse, or retaliation must be reported to the reporting manager immediately. If anyone is in danger, they must contact local authorities immediately.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What restrictions does the Code of Ethics place on the use of drugs and alcohol in the workplace?",
+    "expected_answer": "Associates must not work under the influence of drugs or alcohol. The use, sale, purchase, or possession of illegal drugs, and the abuse of alcohol or doctor-prescribed drugs in the workplace, are strictly prohibited. Impaired performance or illegal substance use observed in another Associate should be reported to the reporting manager.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "How must CF Associates protect company assets and confidential information?",
+    "expected_answer": "They must protect monetary, physical, and intangible assets—including equipment, facilities, funds, confidential information, intellectual property, and information systems—from misuse, abuse, and theft. Assets should be used primarily for CF work. Confidential information must not be provided to a third party without appropriate approvals and non-disclosure agreements.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What should a CF Associate do if approached by the media to speak on behalf of Cognizant Foundation?",
+    "expected_answer": "Unless authorised, the Associate must not speak on behalf of CF. They should direct the media query to the Chief Executive Officer, ask the person to email the CEO, and should not attempt to provide information themselves.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What does the Code of Ethics prohibit regarding discrimination, harassment, and retaliation?",
+    "expected_answer": "CF Directors and Associates must treat others fairly and respectfully and must not discriminate based on legally protected characteristics, tolerate harassment or abuse of authority, or make discriminatory or sexually inappropriate remarks. CF must not allow an offensive, violent, discriminatory, abusive, or hostile environment. Retaliation against good-faith reporters or people participating in an investigation is prohibited.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What is the process for requesting an exception or waiver under CF's Code of Ethics?",
+    "expected_answer": "The Code must be strictly followed, but an exception may be appropriate in special and limited circumstances. An Associate who believes an exception is appropriate should contact the Chief Executive Officer or any Director on the CF Board.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What does Cognizant Foundation's Anti-Corruption Policy prohibit regarding bribes and improper benefits?",
+    "expected_answer": "CF Directors and Associates must not authorise, offer, promise, or provide anything of value to get work completed in CF's favour or secure an advantage. They must not request or accept bribes, kickbacks, or other improper benefits.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What is a facilitation payment, and what is CF's position on it?",
+    "expected_answer": "A facilitation payment is generally a small, unofficial payment to a low-level Government Official to secure or expedite a routine, non-discretionary government action. CF prohibits these payments.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What controls must CF Associates follow when engaging a third party to act on CF's behalf in dealings with Government Officials?",
+    "expected_answer": "They must complete CF's third-party due diligence before engaging the third party. They must also manage the relationship carefully, including reviewing and approving invoices, and watch for facts or circumstances suggesting that the third party may act improperly.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What does the Anti-Corruption Policy require regarding preferential hiring and accurate books and records?",
+    "expected_answer": "Associates must not offer, promise, or provide employment to relatives of an NGO partner or Government Official to improperly influence decision-making; only qualified candidates should be hired and conflicts of interest addressed. Travel and expense reports, financial statements, project grants, and other records must be accurate and complete, and books must reflect the true nature of every transaction.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "How should CF Associates identify and disclose a potential conflict of interest?",
+    "expected_answer": "They should consider whether someone could reasonably believe they are acting in their own interests rather than CF's interests, never use their position, contacts, or knowledge for personal gain, and disclose actual or potential conflicts to the CEO or CF Board of Directors, as appropriate.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What approval is required before a CF employee accepts outside employment or a membership?",
+    "expected_answer": "Before accepting outside employment or any membership, the employee must disclose the opportunity to their reporting manager and receive approval from the CEO or Board of Directors. The policy also requires disclosure and approval before seeking or taking a government or political role. Honorary social, charitable, artistic, literary, or scientific work may be undertaken.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What financial interests are considered substantial under CF's Conflict of Interest Policy?",
+    "expected_answer": "A substantial financial interest is a holding of more than 1% of the outstanding shares of a publicly held company or more than 5% of those of a privately held company. CF Directors and Associates are prohibited from holding a substantial financial interest in a CF vendor or partner.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What restrictions apply when CF Associates have close personal relationships with other Associates?",
+    "expected_answer": "They must not be in a supervisory or control relationship with an Associate with whom they have a close personal relationship, participate in hiring decisions involving that person, or participate in procurement or other CF decisions that could benefit that person.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What criteria must gifts and entertainment meet under CF's procedure?",
+    "expected_answer": "They must be modest and non-lavish, customary for the occasion and recipient, permissible under applicable laws and policies, related to a clear and legitimate business purpose, given openly, and accurately recorded in CF's books and records. They must not involve cash or cash equivalents, improperly influence a decision, create a conflict or appearance of impropriety, embarrass CF if publicly disclosed, or be funded personally to bypass the requirements.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What should an Associate do if offered a gift or entertainment that does not comply with CF's procedure?",
+    "expected_answer": "The Associate should politely decline it. If they are uncomfortable declining, they should immediately contact the CEO or CF Board of Directors to determine the proper disposition.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What must CF Directors and Associates check before offering or accepting gifts or entertainment from third parties or NGO partners?",
+    "expected_answer": "They must confirm that the gift or entertainment meets the checklist in Table A and complies with the limitations and pre-approval requirements in Table B. Limits apply per recipient, per month, and in aggregate for CF. Expenses that do not comply are generally not reimbursed.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What are CF's expectations for partners and vendors regarding subcontractors and conflicts of interest?",
+    "expected_answer": "Partners must disclose all potential conflicts of interest before entering into a contract with CF and immediately disclose any that arise later. They may not use subcontractors to perform CF work unless CF gives prior approval.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What compliance obligations do CF's partners and vendors have under the Partner and Vendor Standards of Conduct?",
+    "expected_answer": "They must comply with applicable Indian laws and requirements concerning working hours, wages, working conditions, workplace health and safety, employee benefits, and environmental protection. They must follow CF's Anti-Corruption Policy, act honestly and with integrity, avoid bribery and other unethical conduct, maintain accurate records, support responsible sourcing, and communicate the Standards to employees working on CF products or services.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "What rights and access does Cognizant Foundation reserve to monitor partner and vendor compliance?",
+    "expected_answer": "CF may conduct announced or unannounced on-site inspections of partner premises. Partners must keep documentation needed to demonstrate compliance on-site and cooperate with CF Associates or third-party monitoring firms during inspections.",
+    "relevant_sources": [
+      "compliance-policies-and-procedures.pdf"
+    ]
+  },
+  {
+    "question": "Who is covered by Cognizant's Human Rights Policy?",
+    "expected_answer": "The policy applies to all directors, officers, and employees of Cognizant entities, subsidiaries, and joint ventures over which Cognizant has operational control; these individuals are collectively called Associates.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "Which international human-rights standards does Cognizant reference in its Human Rights Policy?",
+    "expected_answer": "Cognizant promotes internationally recognized human rights in accordance with the United Nations Declaration of Human Rights and the International Labour Organization's Declaration on Fundamental Principles and Rights at Work, in addition to complying with local laws and regulations.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "How should an Associate report suspected human trafficking in Cognizant's business or a supplier's supply chain?",
+    "expected_answer": "The Associate should promptly inform their manager, local HR Manager, or the Ethics & Compliance Helpline. The policy also makes everyone responsible for proactively reporting human trafficking to the appropriate authorities.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "How does Cognizant define forced labor and trafficking in persons?",
+    "expected_answer": "Forced labor is work or service obtained from a person under threat of a penalty when the person has not offered themselves voluntarily. Trafficking in persons is the use of force, fraud, or coercion to compel people to provide labor or services or commercial sex.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "What does Cognizant's Human Rights Policy require of suppliers and business partners?",
+    "expected_answer": "Cognizant expects suppliers, business partners, and clients to uphold internationally recognized human-rights principles and urges them to adopt similar policies. Cognizant has zero tolerance for human-rights abuses in its supply chain, and its Supplier Standards of Conduct address these abuses and are embedded in vendor contracts throughout the supply chain.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "What rights does Cognizant recognize regarding freedom of association?",
+    "expected_answer": "Associates may freely join a trade union of their choosing, engage in peaceful assembly, and bargain collectively in accordance with the law. Associates and their representatives may openly communicate ideas and concerns to management without fear of discrimination, reprisal, intimidation, or harassment.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "What does Cognizant require to ensure fair and merit-based employment decisions?",
+    "expected_answer": "Associates are entitled to fair treatment in all aspects of employment, including compensation and working conditions consistent with local law. Cognizant does not tolerate discrimination based on legally protected characteristics, including race, color, religion, gender identity, pregnancy, age, national origin, sexual orientation, marital status, disability status, veteran status, or freedom of association, including political affiliations and union memberships.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "What is Cognizant's TRUST Framework intended to achieve?",
+    "expected_answer": "The TRUST Framework is a practical model for embedding Responsible AI across how Cognizant designs, delivers, and manages AI systems, supporting an AI-enabled future that upholds high ethical standards while driving innovation.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "Which global AI frameworks and standards does Cognizant say it actively aligns with?",
+    "expected_answer": "Cognizant lists the OECD AI Principles, UNESCO Ethical AI Guidelines, the EU AI Act, the NIST Risk Management Framework, and ISO AI Standards.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "Who oversees Cognizant's Ethics and Compliance program?",
+    "expected_answer": "The Chief Ethics and Compliance Officer leads the day-to-day operation of the Ethics and Compliance program and organization and reports directly to the Chief Legal and Administrative Officer. Oversight responsibility for the program is vested in the Audit Committee of the Board of Directors.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "What human-rights-related training is mandatory for Cognizant Associates?",
+    "expected_answer": "Mandatory annual training includes Cognizant's Code of Ethics course. Associates also receive the Preventing Harassment and Discrimination course, which encourages a workplace free from behavior that could be interpreted or perceived as harassment, discrimination, or bullying.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "How does Cognizant identify modern-slavery risks among suppliers?",
+    "expected_answer": "Cognizant conducts risk-based modern-slavery due diligence during supplier onboarding and annually reassesses high-risk suppliers.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  },
+  {
+    "question": "How can someone report a violation of Cognizant's Human Rights Policy, and what protection and consequences does the policy describe?",
+    "expected_answer": "A possible violation can be reported through Cognizant's secure and confidential Ethics & Compliance Helpline. Subject to local laws and regulations, a violation may result in disciplinary action up to and including termination. Cognizant does not tolerate retaliation against anyone who submits a good-faith report of a possible violation.",
+    "relevant_sources": [
+      "human-rights-policy.pdf"
+    ]
+  }
+]

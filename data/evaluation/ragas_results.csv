@@ -1,0 +1,47 @@
+question,answer,ground_truth,retrieved_context_count,faithfulness,context_precision,context_recall,context_recall_error,answer_correctness,answer_correctness_error,context_precision_error
+What are Cognizant Foundation's six core values?,"Based on the provided documents, Cognizant Foundation's six core values are:
+
+* Transparency
+* Passion
+* Empowerment
+* Collaboration
+* Impact Focus
+* Integrity
+
+**Source:** `compliance-policies-and-procedures.pdf`, Page 3","Transparency, Passion, Empowerment, Collaboration, Impact Focus, and Integrity.",5,1.0,0.9999999999,,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+"Who is covered by Cognizant Foundation's Code of Ethics, and which activities does it cover?","Based on the provided documents, Cognizant Foundation's Code of Ethics covers:
+
+* **Individuals Covered:** 
+  * All CF employees
+  * Core committee members
+  * Cognizant volunteers
+  * Vendors and NGO partners (collectively referred to as ""Associates"")
+  * CF Directors
+
+*(Source: compliance-policies-and-procedures.pdf, Page 3)*
+
+* **Activities Covered:** 
+  * It applies to all Cognizant Foundation (CF) related activities over which CF has operational control.
+
+*(Source: compliance-policies-and-procedures.pdf, Page 3)*","It applies to CF employees, core committee members, Cognizant volunteers, vendors, NGO partners (collectively called Associates), and CF Directors. It covers CF-related activities over which CF has operational control.",5,1.0,,,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}","503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+"How must CF Directors and Associates report suspected violations of the Code, company policies, or law?","Based on the provided documents, CF Directors and Associates must report any suspected violations of the Code, company policies, or law to the **CEO / CF Board of Directors**. 
+
+**Sources:**
+* `compliance-policies-and-procedures.pdf`, Page 3
+* `compliance-policies-and-procedures.pdf`, Page 4","They must report suspected violations to the CEO or the CF Board of Directors. CF expects individuals to feel comfortable asking questions or reporting concerns without fear of retaliation, and good-faith reporters must not face retaliation.",5,1.0,0.8333333332916666,1.0,,0.5,,
+What labour practices does Cognizant Foundation prohibit?,"Based on the provided documents, Cognizant Foundation expects its partners and suppliers to end human trafficking and never engage in trafficking in persons. This includes:
+* The illegal movement of people
+* Trafficking in persons
+* Sexual exploitation
+* The use of forced or child labor of any form
+
+**Sources:**
+* `human-rights-policy.pdf`, Page 1
+* `compliance-policies-and-procedures.pdf`, Page 14 (regarding the standards expected of partners and vendors)","CF does not use child labour or forced labour, does not condone human trafficking, and will not work with third parties that engage in these practices. Associates are entitled to fair wages and hours consistent with local laws and a workplace free from discrimination.",5,0.2857142857142857,0.49999999995,0.5,,,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+What should CF Associates do if they identify a potential health or safety issue or witness workplace violence?,"Based on the provided documents, CF Associates should take the following actions:
+
+* **Health and Safety Issues:** Associates are expected to promptly report any potential health and safety issues to their reporting manager (Context 1, Page 4).
+* **Workplace Violence:** If an Associate witnesses or is the victim of an act of violence, intimidation, the threat of violence, abuse, retaliation, or other threatening behavior, they must report it to their reporting manager immediately. If they find themselves or fellow Associates in danger, they must contact local authorities immediately (Context 4, Page 4).
+
+**Source:** 
+* `compliance-policies-and-procedures.pdf`, Page 4","They should promptly report potential health and safety issues to their reporting manager. Violence, threats, intimidation, bullying, abuse, or retaliation must be reported to the reporting manager immediately. If anyone is in danger, they must contact local authorities immediately.",5,1.0,0.7499999999625,1.0,,0.8571428571428571,,
